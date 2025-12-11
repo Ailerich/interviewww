@@ -1,0 +1,78 @@
+# ==========================================
+# GLOBAL / OS / EDITOR
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# ==========================================
+# BACKEND (Python & FastAPI)
+# ==========================================
+# Byte-compiled / Optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+backend/venv/
+
+# Environment Variables (PENTING: Jangan commit api keys)
+.env
+backend/.env
+
+# Database (SQLite)
+*.sqlite3
+*.db
+backend/database.db
+
+# ==========================================
+# APP SPECIFIC (Uploads & AI Temp Files)
+# ==========================================
+# Jangan upload video kandidat ke git
+backend/uploads/
+
+# File temp yang mungkin tersisa dari proses analisis audio/video
+temp_*
+*.tmp
+
+# ==========================================
+# FRONTEND (Node.js, Vue, Vite)
+# ==========================================
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build Output
+dist/
+frontend/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment Variables (Frontend)
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
